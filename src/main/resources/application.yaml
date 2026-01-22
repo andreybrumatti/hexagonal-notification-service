@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: notification
+
+server:
+  port: 8082
+
+twilio:
+  account-sid: ${TWILIO_ACCOUNT_SID}
+  auth-token: ${TWILIO_ACCOUNT_TOKEN}
