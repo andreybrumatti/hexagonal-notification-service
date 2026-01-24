@@ -2,9 +2,24 @@ spring:
   application:
     name: notification
 
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: ${USERNAME_APP}
+    password: ${PASSWORD_APP}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
 server:
   port: 8082
 
 twilio:
   account-sid: ${TWILIO_ACCOUNT_SID}
   auth-token: ${TWILIO_ACCOUNT_TOKEN}
+  phone-number:
+    from: ${TWILIO_PHONE_NUMBER_FROM}
+
